@@ -25,9 +25,10 @@ class GeocodingTestCase(TestCase):
         self.assertEqual(
             result.original_line, "Cowley Road Cambridge CB4 0WS United Kingdom"
         )
-        self.assertStartsWith(
-            result.result_line,
-            "Cowley Road, Chesterton, Cambridge, Cambridgeshire, Cambridgeshire and Peterborough, England",
+        self.assertTrue(
+            result.result_line.startswith(
+                "Cowley Road, Chesterton, Cambridge, Cambridgeshire, Cambridgeshire and Peterborough, England"
+            )
         )
         self.assertEqual(result.geocoder, "nominatim")
 
