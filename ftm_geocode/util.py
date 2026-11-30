@@ -29,4 +29,5 @@ def normalize_google(value: str) -> str:
 
     Google errors on non-UTF-8 strings.
     """
-    return ", ".join(_normalize(v, lowercase=False) for v in value.split(","))
+    parts = (_normalize(v, lowercase=False) for v in value.split(","))
+    return ", ".join(p for p in parts if p is not None)
