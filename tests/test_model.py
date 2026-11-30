@@ -5,6 +5,17 @@ from followthemoney.proxy import EntityProxy
 from ftm_geocode.ftm import make_address_proxy
 from ftm_geocode.parsing import ParsedAddress, get_components, parse_address
 from ftm_geocode.settings import Settings
+from ftm_geocode.util import normalize_google
+
+
+class NormalizeGoogleTestCase(TestCase):
+    def test_normalize_google_blank_segments(self):
+        # addresses with trailing/double commas produce blank segments after split;
+        # normality.normalize returns None for those, which previously crashed join
+        self.assertEqual(normalize_google("foo,,bar"), "foo, bar")
+        self.assertEqual(normalize_google("foo, , bar"), "foo, bar")
+        self.assertEqual(normalize_google("foo,"), "foo")
+        self.assertEqual(normalize_google("Cowley Road, Cambridge,"), "Cowley Road, Cambridge")
 
 
 class ParsingTestCase(TestCase):
