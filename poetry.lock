@@ -1830,14 +1830,14 @@ files = [
 
 [[package]]
 name = "geopandas"
-version = "1.2.0"
+version = "1.2.1"
 description = "Geographic pandas extensions"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "geopandas-1.2.0-py3-none-any.whl", hash = "sha256:948fd57df4f713697d5cce149333c0e4714965320c9f5ffa411666c577962eba"},
-    {file = "geopandas-1.2.0.tar.gz", hash = "sha256:72425b0dec1b77122b1e00f72c2b3b91f320cf0331ae236d37e26865e8808628"},
+    {file = "geopandas-1.2.1-py3-none-any.whl", hash = "sha256:5a9504f96b645394b16c6c993349fc398eda8357f2b411af8bb09ee1e9d1c9f0"},
+    {file = "geopandas-1.2.1.tar.gz", hash = "sha256:777f8925eae4c6203e9757ad8bdc45c3aba54a8ca1fcb61e9a977a55547bd38c"},
 ]
 
 [package.dependencies]
@@ -6709,4 +6709,4 @@ postal = ["postal"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<3.15"
-content-hash = "6b179960d203a2dd7c1071fd8f619bbd533d87213b74953b7be85f3ea6563067"
+content-hash = "e0468f09cfddb23682525e31f9160b12b2c5bb744f6d105d877e754537c3a529"
